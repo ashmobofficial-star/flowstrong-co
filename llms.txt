@@ -1,0 +1,30 @@
+# FlowStrong Product Guide
+
+> Independent, affiliate-funded reference page about FlowStrong, a capsule dietary supplement with pumpkin seed, zinc and prostate botanicals, marketed for prostate health. Not the manufacturer or seller. Facts checked 8 December 2026.
+
+## Key facts
+- Form and serving: veggie capsule; one daily per the seller.
+- Supply: 30 capsules per bottle.
+- Allergens: none published; bottle image shows gluten-free icon.
+- No clinical trial of the finished product was found.
+- The seller's pages show '2 free bonuses' banners without naming any bonuses, and describe shipping inconsistently.
+- Listed ingredients: Saw Palmetto Extract; Pumpkin Seed Extract; Stinging Nettle (leaf); Tomato Powder (lycopene source); Pygeum Africanum Bark; Zinc
+- Package prices shown: 2 Bottles $79/bottle (Shipping), 3 Bottles $69/bottle (FREE Shipping), 6 Bottles $49/bottle (FREE Shipping)
+- Seller guarantee: 60 days (seller terms apply)
+- Retailer: BuyGoods
+
+## Main pages
+- [Home](https://flowstrong-co.vercel.app/): overview and product information
+- [Ingredients](https://flowstrong-co.vercel.app/#ingredients): published ingredients and amounts
+- [Comparison](https://flowstrong-co.vercel.app/#comparison): how to compare it with other supplements
+- [Pricing](https://flowstrong-co.vercel.app/#pricing): package options
+- [FAQ](https://flowstrong-co.vercel.app/#faq): 10 questions
+- [Sources](https://flowstrong-co.vercel.app/#sources): educational resources
+
+## Legal
+- [Privacy Policy](https://flowstrong-co.vercel.app/privacy-policy/)
+- [Terms of Use](https://flowstrong-co.vercel.app/terms-of-use/)
+- [FDA Disclaimer](https://flowstrong-co.vercel.app/fda-disclaimer/)
+- [Affiliate Disclosure](https://flowstrong-co.vercel.app/affiliate-disclosure/)
+- [Shipping Policy](https://flowstrong-co.vercel.app/shipping-policy/)
+- [Refund Policy](https://flowstrong-co.vercel.app/refund-policy/)
